@@ -1,0 +1,9 @@
+*.log
+.env
+.env.*
+.DS_Store
+private/
+evals-dev/
+maintainer/
+__pycache__/
+*.zip
