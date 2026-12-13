@@ -27,6 +27,8 @@
 GitHub：[yier-lau](https://github.com/yier-lau)  
 项目：[yier-lau/zhiheng](https://github.com/yier-lau/zhiheng)
 
+需要维护版本时，也可以直接说「检查知衡有没有更新」或「帮我把知衡更新到最新发布版本」。
+
 那么，你现在正在思考什么事情？
 
 ---
